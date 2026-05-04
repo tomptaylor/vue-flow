@@ -1,7 +1,7 @@
 <script setup>
-import Aviation from "./pages/Aviation.vue";
+import Gallary from "./pages/Gallary.vue";
 </script>
 
 <template>
-  <Aviation />
+  <Gallary />
 </template>
